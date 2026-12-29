@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5fbfa">
+  <meta name="description" content="HealAura Dubai — an offline health information companion.">
+  <title>HealAura | Dubai</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="HealAura home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-name">HEAL<span>AURA</span></span>
+      </a>
+      <span class="location"><span class="status-dot"></span> DUBAI · OFFLINE</span>
+    </header>
+
+    <section class="chat-card" aria-label="HealAura health information chat">
+      <div class="chat-heading">
+        <div class="avatar" aria-hidden="true">✦</div>
+        <div>
+          <h1>Health information, made simple</h1>
+          <p>General information to help you find a useful next step.</p>
+        </div>
+      </div>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions text">
+        <article class="message assistant-message">
+          <div class="message-label shimmer">HEALAURA</div>
+          <div class="bubble">Marhaba! I can share general health information. What would you like to know?</div>
+        </article>
+      </div>
+
+      <div class="quick-prompts" aria-label="Example questions">
+        <button type="button" data-prompt="Tell me about dehydration">Dehydration</button>
+        <button type="button" data-prompt="Dust allergy">Dust allergy</button>
+        <button type="button" data-prompt="Heat exhaustion">Heat exhaustion</button>
+        <button type="button" data-prompt="Dubai emergency contacts">UAE contacts</button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <label class="visually-hidden" for="question">Your question</label>
+        <input id="question" name="question" type="text" maxlength="500" autocomplete="off" placeholder="Ask a health question…" required>
+        <button class="send-button" type="submit" aria-label="Send question">Send <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="disclaimer">General information only — not a diagnosis or a substitute for professional care.</p>
+    </section>
+
+    <footer class="footer"><span>For immediate medical emergencies in the UAE, call <strong>998</strong>.</span></footer>
+  </main>
+</body>
+</html>
